@@ -1,0 +1,76 @@
+# Build directories
+build/
+build-*/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compiled files
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.a
+*.so
+*.dylib
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+*.cmake
+!CMakeLists.txt
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+shaders.log
+
+# Runtime directories (keep structure but ignore large files)
+SpatioVerseRuntime/*.exe
+SpatioVerseRuntime/*.dll
+SpatioVerseRuntime/plugins/
+SpatioVerseRuntime/textures/
+SpatioVerseRuntime/models/
+SpatioVerseRuntime/shaders.log
+
+# Package directories
+SpatioVerse_Release_*/
+SpatioVerse_v*_Portable.zip
+installer/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# vcpkg
+vcpkg/
+vcpkg-new/
+
+# Archives (keep source, ignore built packages)
+*.zip
+*.7z
+*.rar
+!SpatioVerse_v*_Portable.zip
+
